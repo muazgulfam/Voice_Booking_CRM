@@ -1,0 +1,262 @@
+# AI Voice Booking Platform - .gitignore
+
+# ================================
+# Python
+# ================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ================================
+# Virtual Environments
+# ================================
+venv/
+venv38/
+env/
+ENV/
+.venv/
+.ENV/
+pyvenv.cfg
+
+# ================================
+# IDE & Editor Files
+# ================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ================================
+# Environment & Configuration
+# ================================
+.env
+.env.local
+.env.production
+.env.staging
+config.ini
+settings.json
+
+# Database credentials and connection strings
+database.conf
+mongodb.conf
+
+# ================================
+# AI & Machine Learning Models
+# ================================
+# Whisper models (these are large and will be downloaded automatically)
+*.pt
+*.pth
+*.bin
+*.safetensors
+whisper_models/
+models/
+checkpoints/
+
+# TTS models cache
+.TTS/
+tts_models/
+
+# Rasa models
+rasa_models/
+models.tar.gz
+*.tar.gz
+
+# ================================
+# Audio Files & Media
+# ================================
+# Generated audio files
+generated_audio/
+audio_temp/
+temp_audio/
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+
+# Uploaded voice files for testing
+uploads/
+test_audio/
+voice_samples/
+
+# ================================
+# Logs & Debug Files
+# ================================
+*.log
+logs/
+debug.log
+error.log
+access.log
+uvicorn.log
+
+# ================================
+# Temporary Files
+# ================================
+tmp/
+temp/
+.tmp/
+*.tmp
+*.temp
+
+# ================================
+# Testing
+# ================================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.cache
+
+# Test databases
+test.db
+test_*.db
+
+# ================================
+# Documentation
+# ================================
+docs/_build/
+site/
+
+# ================================
+# OS Generated Files
+# ================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+desktop.ini
+
+# ================================
+# Database Files (if using local DBs)
+# ================================
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# MongoDB dumps
+dump/
+mongodump/
+
+# ================================
+# FastAPI Specific
+# ================================
+# Auto-generated OpenAPI files
+openapi.json
+
+# ================================
+# Package Management
+# ================================
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ================================
+# Jupyter Notebooks (if used for testing/analysis)
+# ================================
+.ipynb_checkpoints/
+*.ipynb
+
+# ================================
+# Docker (if you add containerization later)
+# ================================
+docker-compose.override.yml
+.dockerignore
+
+# ================================
+# Cloud & Deployment
+# ================================
+# AWS
+.aws/
+aws-credentials.json
+
+# Google Cloud
+gcloud/
+service-account.json
+
+# Heroku
+.heroku/
+
+# ================================
+# Voice Booking Platform Specific
+# ================================
+# Backup files
+backup/
+*.backup
+
+# CSV data exports
+exports/
+*.csv
+
+# Audio processing cache
+audio_cache/
+stt_cache/
+tts_cache/
+
+# Training data (if you collect voice samples later)
+training_data/
+voice_data/
+labeled_audio/
+
+# API keys and secrets
+api_keys.json
+secrets.json
+credentials.json
+
+# Performance monitoring
+profiling/
+*.prof
+
+# Custom configurations
+custom_config.py
+local_settings.py
+
+# User uploaded content
+user_uploads/
+customer_audio/
+
+# ================================
+# Future Features (commenting for later use)
+# ================================
+# Redis cache files (if you add caching)
+# dump.rdb
+
+# Nginx logs (if you deploy with nginx)
+# nginx_access.log
+# nginx_error.log
+
+# SSL certificates (if you add HTTPS)
+# *.pem
+# *.crt
+# *.key
